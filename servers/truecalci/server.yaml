@@ -1,0 +1,22 @@
+name: truecalci
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - tax
+    - calculators
+    - remote
+about:
+  title: TrueCalci
+  description: Exact tax and finance calculators for AI assistants, covering the United States, India and global rules. Tax results name the rule set and date used.
+  icon: https://truecalci.com/assets/brand-logo-512.png
+remote:
+  transport_type: streamable-http
+  url: https://truecalci.com/mcp
+oauth:
+  - provider: truecalci
+    secret: truecalci.personal_access_token
+    env: TRUECALCI_PERSONAL_ACCESS_TOKEN
